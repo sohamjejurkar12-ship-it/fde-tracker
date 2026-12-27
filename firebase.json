@@ -1,0 +1,8 @@
+{
+  "firestore": { "rules": "firestore.rules" },
+  "hosting": {
+    "public": "app",
+    "rewrites": [{ "source": "**", "destination": "/index.html" }],
+    "headers": [{ "source": "/@(sw.js|index.html)", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }]
+  }
+}
